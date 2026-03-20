@@ -1,0 +1,42 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#050505"/>
+  <g opacity="0.7" filter="url(#a)">
+    <circle cx="228" cy="215" r="160" fill="#D9D9D9">
+      <animate attributeName="cy" values="215;245;215" dur="8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g opacity="0.55" filter="url(#b)">
+    <circle cx="940" cy="575" r="190" fill="#A8C1FF">
+      <animate attributeName="cx" values="940;900;940" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="86" y="92" width="1028" height="616" rx="36" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+  <rect x="128" y="134" width="330" height="532" rx="28" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="500" y="134" width="572" height="184" rx="28" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="500" y="352" width="572" height="314" rx="28" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="162" y="180" width="120" height="14" rx="7" fill="white" fill-opacity="0.9"/>
+  <rect x="162" y="212" width="202" height="10" rx="5" fill="white" fill-opacity="0.22"/>
+  <rect x="162" y="486" width="98" height="10" rx="5" fill="white" fill-opacity="0.22"/>
+  <rect x="162" y="516" width="148" height="10" rx="5" fill="white" fill-opacity="0.16"/>
+  <path d="M168 430C209 370 248 380 286 398C324 416 351 420 390 298" stroke="white" stroke-width="10" stroke-linecap="round">
+    <animate attributeName="d" values="M168 430C209 370 248 380 286 398C324 416 351 420 390 298;M168 430C205 350 250 392 288 405C326 418 355 408 390 282;M168 430C209 370 248 380 286 398C324 416 351 420 390 298" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="390" cy="298" r="14" fill="white"/>
+  <rect x="540" y="180" width="170" height="14" rx="7" fill="white" fill-opacity="0.9"/>
+  <rect x="540" y="214" width="240" height="10" rx="5" fill="white" fill-opacity="0.22"/>
+  <rect x="540" y="398" width="180" height="14" rx="7" fill="white" fill-opacity="0.9"/>
+  <rect x="540" y="432" width="228" height="10" rx="5" fill="white" fill-opacity="0.22"/>
+  <rect x="540" y="470" width="492" height="150" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+  <path d="M575 571L655 486L735 526L830 420L997 520" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="997" cy="520" r="14" fill="white"/>
+  <defs>
+    <filter id="a" x="-132" y="-145" width="720" height="720" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="100"/>
+    </filter>
+    <filter id="b" x="550" y="185" width="780" height="780" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="110"/>
+    </filter>
+  </defs>
+</svg>
